@@ -88,10 +88,25 @@ export default {
             height: '0',
           },
         },
+        'color-change': {
+          '0%, 100%': {
+            backgroundColor: 'hsl(var(--background))',
+          },
+          '25%': {
+            backgroundColor: 'hsl(var(--destructive))',
+          },
+          '50%': {
+            backgroundColor: 'hsl(var(--primary))',
+          },
+          '75%': {
+            backgroundColor: 'hsl(var(--accent))',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'color-change': 'color-change 8s ease-in-out infinite',
       },
     },
   },

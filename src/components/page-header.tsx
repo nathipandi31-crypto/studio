@@ -8,15 +8,15 @@ interface PageHeaderProps {
 
 export function PageHeader({ title, description, children }: PageHeaderProps) {
   return (
-    <div className="mb-6 flex flex-wrap items-center justify-between gap-4">
+    <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-lg p-4 animate-color-change">
       <div className="flex items-center gap-4">
         <SidebarTrigger className="md:hidden" />
         <div>
-          <h1 className="font-headline text-2xl font-bold tracking-tight md:text-3xl">
+          <h1 className="font-headline text-2xl font-bold tracking-tight md:text-3xl text-white">
             {title}
           </h1>
           {description && (
-            <p className="text-muted-foreground">{description}</p>
+            <p className="text-muted-foreground text-white">{description}</p>
           )}
         </div>
       </div>
